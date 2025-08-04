@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>All Users</title>
+  </head>
+  <body class="bg-gray-100 min-h-screen p-10">
+    <h1 class="text-2xl font-bold mb-6 text-center">All Users</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <% users.forEach(user => { %>
+        <div class="bg-white p-4 rounded shadow">
+          <img src="<%= user.image %>" alt="User" class="w-24 h-24 rounded-full object-cover mx-auto mb-4" />
+          <h2 class="text-lg font-semibold text-center"><%= user.name %></h2>
+          <p class="text-center text-gray-600"><%= user.email %></p>
+        </div>
+      <% }) %>
+    </div>
+  </body>
+</html>
